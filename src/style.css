@@ -141,6 +141,9 @@ kbd { font-family: inherit; font-size: 12px; padding: 1px 6px; border: 1px solid
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
 .dot.easy { background: #4a8cff; } .dot.fast { background: #ff3b30; } .dot.brute { background: #c8903a; }
 #best { margin-top: 14px; color: var(--gold); font-size: 14px; }
+.made-by { margin-top: 22px; font-size: 13px; letter-spacing: 1px; color: var(--muted); }
+.made-by a { color: inherit; }
+.made-by a:hover { color: var(--ink); }
 #go-stats { margin-top: 16px; font-size: 18px; line-height: 1.7; }
 
 @media (max-width: 700px) {
